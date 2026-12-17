@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/github-cover.png" alt="Nilton Amorim | DevList" width="100%">
+</p>
+
 # Nilton Amorim | DevList
 
 ### Tecnologia, desenvolvimento e produtos digitais | DevList
